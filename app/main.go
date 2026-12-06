@@ -27,7 +27,8 @@ func main() {
 		payload := map[string]any{
 			"token":    os.Getenv("KPZ_BRAVO"),
 			"hostname": hostname,
-			"amber":    true,
+			// "amber":    true,
+			"amber":    false,
 		}
 
 		w.Header().Set("Content-Type", "application/json")
