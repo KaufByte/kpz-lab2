@@ -1,0 +1,12 @@
+.git
+.gitignore
+logs
+README.md
+variant.sh
+variant.env
+session.sh
+app/node_modules
+app/__pycache__
+app/.venv
+**/*.pyc
+**/*.bak

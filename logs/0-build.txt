@@ -1,0 +1,65 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile:
+#1 transferring dockerfile: 208B 0.0s done
+#1 DONE 0.3s
+
+#2 [internal] load metadata for docker.io/library/golang:1.27
+#2 ...
+
+#3 [auth] library/golang:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/golang:1.27
+#2 DONE 2.3s
+
+#4 [internal] load .dockerignore
+#4 transferring context:
+#4 transferring context: 180B 0.0s done
+#4 DONE 0.3s
+
+#5 [internal] load build context
+#5 DONE 0.0s
+
+#6 [1/6] FROM docker.io/library/golang:1.27@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5
+#6 resolve docker.io/library/golang:1.27@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5 0.1s done
+#6 DONE 0.2s
+
+#6 [1/6] FROM docker.io/library/golang:1.27@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5
+#6 DONE 0.5s
+
+#5 [internal] load build context
+#5 transferring context: 1.27kB 0.0s done
+#5 DONE 0.3s
+
+#7 [2/6] WORKDIR /app
+#7 DONE 0.3s
+
+#8 [3/6] COPY app/go.mod app/go.sum ./
+#8 DONE 0.5s
+
+#9 [4/6] RUN go mod download
+#9 DONE 1.6s
+
+#10 [5/6] COPY app/ ./
+#10 DONE 0.4s
+
+#11 [6/6] RUN CGO_ENABLED=0 go build -o /app/server .
+#11 DONE 7.9s
+
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 4.1s done
+#12 exporting manifest sha256:9d1915c9854c8617bbc1faf9d87afa153c8810ca623ca10f930836add6c8b2d0 0.1s done
+#12 exporting config sha256:112c0116022a3fdb77bf5b8e9b00153198f978ae8c62482e0521ee706c3fdef0
+#12 exporting config sha256:112c0116022a3fdb77bf5b8e9b00153198f978ae8c62482e0521ee706c3fdef0 0.1s done
+#12 exporting attestation manifest sha256:0073c3deb4f95d3e2b4abd22b1bf22286d1742d22c9d51bc711fb63e521962ee
+#12 exporting attestation manifest sha256:0073c3deb4f95d3e2b4abd22b1bf22286d1742d22c9d51bc711fb63e521962ee 0.1s done
+#12 exporting manifest list sha256:89d845cf3a2be4db06afdd5f77bbf9b609ee739b44ed666e5adce54c9e5364a5
+#12 exporting manifest list sha256:89d845cf3a2be4db06afdd5f77bbf9b609ee739b44ed666e5adce54c9e5364a5 0.1s done
+#12 naming to docker.io/library/kpz-ci:local
+#12 naming to docker.io/library/kpz-ci:local 0.0s done
+#12 unpacking to docker.io/library/kpz-ci:local
+#12 unpacking to docker.io/library/kpz-ci:local 1.3s done
+#12 DONE 6.1s
