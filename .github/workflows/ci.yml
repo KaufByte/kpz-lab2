@@ -6,9 +6,10 @@ on:
 permissions:
   contents: read
 
+# env:
+#   CACHE_VERSION: normal-1
 env:
   CACHE_VERSION: normal-1
-
 jobs:
   lint:
     runs-on: ubuntu-latest
