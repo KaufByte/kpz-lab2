@@ -156,3 +156,5 @@ sh: 1: exec: /app/server-does-not-exist: not found
 | Що перевірено самостійно і як | |
 
 Якщо ШІ не використовувався, вказати це явно.
+
+<!-- T1 trigger verification: branch trigger-check -->
