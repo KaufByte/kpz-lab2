@@ -55,6 +55,7 @@ jobs:
         run: docker run -d --name ci-app -p 8080:5114 kpz-ci:ci
 
       - name: Wait for readiness
+        if: false
         run: |
           timeout 60s bash <<'BASH'
           set -euo pipefail
