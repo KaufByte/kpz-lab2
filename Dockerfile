@@ -1,4 +1,4 @@
-FROM golang:latest
+FROM golang:1.27
 WORKDIR /app
 COPY app/go.mod app/go.sum ./
 RUN go mod download
